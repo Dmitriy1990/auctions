@@ -25,13 +25,13 @@ export type AuctionListItemTradingStatus =
 
 // eslint-disable-next-line @typescript-eslint/no-redeclare
 export const AuctionListItemTradingStatus = {
-  Planning: "Planning",
-  Auction: "Auction",
-  DeterminateWinner: "DeterminateWinner",
-  WaitDeal: "WaitDeal",
-  InProgress: "InProgress",
-  Finished: "Finished",
-  Stopped: "Stopped",
-  Canceled: "Canceled",
-  Unknown: "Unknown",
+  Planning: 'Планирование',
+  Auction: 'Идут торги',
+  DeterminateWinner: 'Определение победителя',
+  WaitDeal: 'Ожидание сделки',
+  InProgress: 'В работе',
+  Finished: 'Завершён',
+  Stopped: 'Остановлен',
+  Canceled: 'Отменён',
+  Unknown: 'Unknown',
 } as const;

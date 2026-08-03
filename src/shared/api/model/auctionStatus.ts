@@ -22,13 +22,13 @@ export type AuctionStatus = (typeof AuctionStatus)[keyof typeof AuctionStatus];
 
 // eslint-disable-next-line @typescript-eslint/no-redeclare
 export const AuctionStatus = {
-  Planning: "Planning",
-  Auction: "Auction",
-  DeterminateWinner: "DeterminateWinner",
-  WaitDeal: "WaitDeal",
-  InProgress: "InProgress",
-  Finished: "Finished",
-  Stopped: "Stopped",
-  Canceled: "Canceled",
-  Unknown: "Unknown",
+  Planning: 'Планирование',
+  Auction: 'Торги идут',
+  DeterminateWinner: 'Определение победителя',
+  WaitDeal: 'Ожидание сделки',
+  InProgress: 'В работе',
+  Finished: 'Завершён',
+  Stopped: 'Остановлен',
+  Canceled: 'Отменён',
+  Unknown: 'Unknown',
 } as const;

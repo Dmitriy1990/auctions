@@ -19,13 +19,13 @@ export type TradingStatus = (typeof TradingStatus)[keyof typeof TradingStatus];
 
 // eslint-disable-next-line @typescript-eslint/no-redeclare
 export const TradingStatus = {
-  NotParticipating: "NotParticipating",
-  Leading: "Leading",
-  Losing: "Losing",
-  OnPending: "OnPending",
-  Confirmed: "Confirmed",
-  ChoosingWinner: "ChoosingWinner",
-  Winner: "Winner",
-  Accepted: "Accepted",
-  Unknown: "Unknown",
+  NotParticipating: 'Не участвует',
+  Leading: 'Лидирует',
+  Losing: 'Перебит',
+  OnPending: 'В ожидании',
+  Confirmed: 'Подтверждён',
+  ChoosingWinner: 'Выбор победителя',
+  Winner: 'Победитель',
+  Accepted: 'Принят',
+  Unknown: 'Unknown',
 } as const;

@@ -19,11 +19,10 @@
 export type AuctionListItemMainAucType =
   (typeof AuctionListItemMainAucType)[keyof typeof AuctionListItemMainAucType];
 
-// eslint-disable-next-line @typescript-eslint/no-redeclare
 export const AuctionListItemMainAucType = {
-  Request: "Request",
-  Up: "Up",
-  Down: "Down",
-  FixPrice: "FixPrice",
-  Unknown: "Unknown",
+  Request: 'Request',
+  Up: 'Up',
+  Down: 'Down',
+  FixPrice: 'FixPrice',
+  Unknown: 'Unknown',
 } as const;

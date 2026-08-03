@@ -22,10 +22,10 @@ export type AuctionListItemTradingStatusMobile =
 
 // eslint-disable-next-line @typescript-eslint/no-redeclare
 export const AuctionListItemTradingStatusMobile = {
-  NotParticipating: "NotParticipating",
-  Leading: "Leading",
-  Losing: "Losing",
-  Winner: "Winner",
-  Confirmed: "Confirmed",
-  Unknown: "Unknown",
+  NotParticipating: 'Не участвует',
+  Leading: 'Лидирует',
+  Losing: 'Перебит',
+  Winner: 'Победитель',
+  Confirmed: 'Подтверждён',
+  Unknown: 'Unknown',
 } as const;

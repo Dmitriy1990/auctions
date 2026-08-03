@@ -17,7 +17,7 @@ export const AuctionBetPageComponent = observer(() => {
   const auctionsStore = useAuctionsStore();
 
   useEffect(() => {
-    void auctionsStore.loadDetail(auctionUuid);
+    auctionsStore.loadDetail(auctionUuid);
   }, [auctionsStore, auctionUuid]);
 
   if (auctionsStore.detailLoading && !auctionsStore.detail) {
@@ -25,9 +25,7 @@ export const AuctionBetPageComponent = observer(() => {
   }
 
   if (auctionsStore.detailError || !auctionsStore.detail) {
-    return (
-      <AuctionErrorComponent onRetry={() => auctionsStore.loadDetail(auctionUuid)} />
-    );
+    return <AuctionErrorComponent onRetry={() => auctionsStore.loadDetail(auctionUuid)} />;
   }
 
   const auction = auctionsStore.detail;
@@ -38,8 +36,7 @@ export const AuctionBetPageComponent = observer(() => {
         to="/auction/$auctionUuid"
         params={{ auctionUuid: auctionUuid! }}
         className={`inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors ${buttonVariants({ variant: 'link', size: 'sm' })} p-0 h-auto`}>
-        <ArrowLeft className="h-4 w-4" />
-        К аукциону
+        <ArrowLeft className="h-4 w-4" />К аукциону
       </Link>
 
       <header className="space-y-1">
